@@ -1,6 +1,6 @@
 # Generated with generate-licenses-for-rpmlint.py script from spec-cleaner:
 # URL: https://github.com/rpm-software-management/spec-cleaner
-# Source data: SPDX license list 3.29.0, fetched 2026-10-26
+# Source data: SPDX license list 4103e93, fetched 2026-12-01
 
 ValidLicenses = [
     "0BSD",
@@ -207,6 +207,8 @@ ValidLicenses = [
     "BSD-3-Clause-acpica+",
     "BSD-3-Clause-flex",
     "BSD-3-Clause-flex+",
+    "BSD-3-Clause-pos-unchanged",
+    "BSD-3-Clause-pos-unchanged+",
     "BSD-4-Clause",
     "BSD-4-Clause",
     "BSD-4-Clause",
@@ -247,6 +249,8 @@ ValidLicenses = [
     "BSL-1.0+",
     "BUSL-1.1",
     "BUSL-1.1+",
+    "BaKoMa",
+    "BaKoMa+",
     "Baekmuk",
     "Baekmuk+",
     "Bahyph",
@@ -793,6 +797,8 @@ ValidLicenses = [
     "HPND-UC+",
     "HPND-UC-export-US",
     "HPND-UC-export-US+",
+    "HPND-X11",
+    "HPND-X11+",
     "HPND-doc",
     "HPND-doc+",
     "HPND-doc-sell",
@@ -1038,6 +1044,8 @@ ValidLicenses = [
     "MIT-enna+",
     "MIT-feh",
     "MIT-feh+",
+    "MIT-kdevelop-ideal",
+    "MIT-kdevelop-ideal+",
     "MIT-open-group",
     "MIT-open-group+",
     "MIT-testregex",
@@ -1281,6 +1289,8 @@ ValidLicenses = [
     "PADL+",
     "PDDL-1.0",
     "PDDL-1.0+",
+    "PDL-Japan-1.0",
+    "PDL-Japan-1.0+",
     "PHP-3.0",
     "PHP-3.0+",
     "PHP-3.01",
